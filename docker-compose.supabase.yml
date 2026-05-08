@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    environment:
+      PORT: "8080"
+      DATABASE_URL: "${SUPABASE_DATABASE_URL}"
+    ports:
+      - "8080:8080"
